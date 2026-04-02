@@ -1,0 +1,36 @@
+.card {
+    padding: 7px;
+    justify-content: space-between;
+    box-shadow: 0px 10px 30px rgba(0,0,0,0.3);    
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 20px;
+
+}
+
+.card .melvil {
+    width: 250px;
+    border-radius: 6px;
+    display: block;
+    margin: 15px 0;
+    margin: 15px auto;
+    text-align: center;
+}
+
+.card p {
+    text-align: center;
+}
+
+.card .button {
+    display: inline-block;
+    margin-top: 10px;
+}
+
+.card .joshua {
+    width: 250px;
+    border-radius: 50px;
+    display: block;
+    margin: 15px 0;
+    margin: 15px auto;
+    text-align: center;
+}

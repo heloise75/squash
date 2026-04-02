@@ -1,0 +1,70 @@
+@import url("components/container.css");
+@import url("components/logo.css");
+@import url("components/button.css");
+@import url("components/banner.css");
+@import url("components/card.css");
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    color: white;
+    font-size: 48px;
+    letter-spacing: 0.7px;
+
+}
+
+h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 300;
+    color: white;
+    font-size: 25px;
+    letter-spacing: 1px;
+}
+
+h3 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    color: #2c3e50;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-align: left;
+    border-left: 2px solid #2c3e50;
+    padding-left: 12px;
+}
+
+h4 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 500;
+    color: #2c3e50;
+    font-size: 28px;
+    letter-spacing: 0.5px;
+    margin-top: 40px;
+    margin-bottom: 15px;
+    text-align: left;
+    text-align: center;
+}
+
+p {
+    font-family: 'Roboto', sans-serif;
+    font-weight: 300;
+    font-size: 18px;
+    color: #555;
+    line-height: 1.7;
+    text-align: left; 
+    margin-bottom: 20px;
+    max-width: 800px; 
+}
+
+.joshua {
+    width: 250px;
+    border-radius: 50px;
+    display: block;
+    margin: 15px 0;
+    margin: 15px auto;
+    text-align: center;
+}
+
+a {
+    text-decoration: none; 
+}   
